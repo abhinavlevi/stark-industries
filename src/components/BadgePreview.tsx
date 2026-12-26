@@ -138,7 +138,11 @@ export const BadgePreview: React.FC<BadgePreviewProps> = ({
 
       {/* Light Mode Preview Pedestal */}
       <div
-        className="w-full rounded-2xl border border-slate-200 bg-[#F1F5F9] p-4 sm:p-10 flex items-center justify-center min-h-[420px] sm:min-h-[560px] overflow-hidden shadow-inner relative"
+        className={`w-full rounded-2xl border border-slate-200 bg-[#F1F5F9] p-4 sm:p-10 flex items-center justify-center overflow-hidden shadow-inner relative ${
+          profile.orientation === 'horizontal'
+            ? 'min-h-[290px] sm:min-h-[460px]'
+            : 'min-h-[500px] sm:min-h-[560px]'
+        }`}
         style={{
           backgroundImage:
             'radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.9) 0%, transparent 80%), linear-gradient(rgba(148, 163, 184, 0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(148, 163, 184, 0.1) 1px, transparent 1px)',

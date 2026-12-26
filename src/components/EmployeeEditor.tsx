@@ -49,11 +49,18 @@ export const EmployeeEditor: React.FC<EmployeeEditorProps> = ({
   return (
     <div className="flex flex-col gap-5">
       {/* 1. Format Variation Selector */}
-      <fieldset className="bg-white p-4 sm:p-5 rounded-2xl border border-slate-200 shadow-xs">
-        <legend className="text-xs font-bold uppercase tracking-wider text-slate-600 mb-2.5">
+      <div
+        role="group"
+        aria-labelledby="badge-variation-heading"
+        className="bg-white p-4 sm:p-5 rounded-2xl border border-slate-200 shadow-xs"
+      >
+        <p
+          id="badge-variation-heading"
+          className="text-xs font-bold uppercase tracking-wider text-slate-600 mb-2.5"
+        >
           Badge Variation
-        </legend>
-        <div className="grid grid-cols-2 gap-3">
+        </p>
+        <div className="grid grid-cols-2 gap-2.5 sm:gap-3">
           {/* Vertical Variation */}
           <button
             type="button"
@@ -120,14 +127,21 @@ export const EmployeeEditor: React.FC<EmployeeEditorProps> = ({
             </div>
           </button>
         </div>
-      </fieldset>
+      </div>
 
       {/* 2. Character Presets */}
-      <fieldset className="bg-white p-4 sm:p-5 rounded-2xl border border-slate-200 shadow-xs">
-        <legend className="text-xs font-bold uppercase tracking-wider text-slate-600 mb-3">
+      <div
+        role="group"
+        aria-labelledby="employee-profile-heading"
+        className="bg-white p-4 sm:p-5 rounded-2xl border border-slate-200 shadow-xs"
+      >
+        <p
+          id="employee-profile-heading"
+          className="text-xs font-bold uppercase tracking-wider text-slate-600 mb-3"
+        >
           Employee Profile
-        </legend>
-        <div className="grid grid-cols-3 gap-3">
+        </p>
+        <div className="grid grid-cols-3 gap-2 sm:gap-3">
           {PRESET_PROFILES.map((preset) => {
             const isSelected = selectedPresetId === preset.id;
             return (
@@ -139,14 +153,14 @@ export const EmployeeEditor: React.FC<EmployeeEditorProps> = ({
                   soundFx.playClick();
                   onSelectPreset(preset.id);
                 }}
-                className={`relative flex flex-col items-center p-3 rounded-xl border text-center transition-all cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0077B6] ${
+                className={`relative flex flex-col items-center p-2 sm:p-3 rounded-xl border text-center transition-all cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0077B6] ${
                   isSelected
                     ? 'bg-blue-50/80 border-[#0077B6] text-[#035388] shadow-sm'
                     : 'bg-slate-50/60 border-slate-200 hover:border-slate-300 text-slate-800 hover:bg-slate-50'
                 }`}
               >
                 {/* Thumbnail Avatar */}
-                <div className="w-11 h-11 rounded-full overflow-hidden bg-slate-200 mb-2 border border-slate-300/80 shrink-0">
+                <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-full overflow-hidden bg-slate-200 mb-1.5 sm:mb-2 border border-slate-300/80 shrink-0">
                   {preset.avatarUrl ? (
                     <img
                       src={preset.avatarUrl}
@@ -164,10 +178,10 @@ export const EmployeeEditor: React.FC<EmployeeEditorProps> = ({
                   )}
                 </div>
 
-                <span className="text-xs font-bold leading-tight truncate w-full">
+                <span className="text-[11px] sm:text-xs font-bold leading-tight w-full break-words">
                   {preset.name}
                 </span>
-                <span className="text-[11px] text-slate-700 truncate w-full mt-0.5">
+                <span className="text-[10px] sm:text-[11px] text-slate-700 truncate w-full mt-0.5">
                   {preset.role}
                 </span>
 
@@ -183,7 +197,7 @@ export const EmployeeEditor: React.FC<EmployeeEditorProps> = ({
             );
           })}
         </div>
-      </fieldset>
+      </div>
 
       {/* 3. Badge Form Fields */}
       <div className="bg-white p-4 sm:p-5 rounded-2xl border border-slate-200 shadow-xs space-y-4">
