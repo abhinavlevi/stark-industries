@@ -108,16 +108,16 @@ export const BadgePreview: React.FC<BadgePreviewProps> = ({
   return (
     <div className="flex flex-col gap-4">
       {/* Top Controls Bar */}
-      <div className="flex items-center justify-between">
-        <div className="flex items-center gap-2">
-          <span className="text-xs font-bold uppercase tracking-wider text-slate-500">
+      <div className="flex items-center justify-between gap-2 flex-wrap">
+        <div className="flex items-center gap-2 flex-wrap">
+          <span className="text-xs font-bold uppercase tracking-wider text-slate-600">
             Live Preview
           </span>
-          <span className="px-2 py-0.5 rounded-full bg-blue-50 text-[#0077B6] border border-blue-200 text-[11px] font-semibold">
+          <span className="px-2 py-0.5 rounded-full bg-blue-50 text-[#035388] border border-blue-200 text-[11px] font-semibold">
             {profile.orientation === 'vertical' ? 'Vertical 320×490' : 'Horizontal 500×335'}
           </span>
-          <span className="text-xs text-slate-400">•</span>
-          <span className="text-xs font-semibold text-slate-600 capitalize">
+          <span className="text-xs text-slate-500" aria-hidden="true">•</span>
+          <span className="text-xs font-semibold text-slate-700 capitalize">
             {side} side
           </span>
         </div>
@@ -129,25 +129,30 @@ export const BadgePreview: React.FC<BadgePreviewProps> = ({
             soundFx.playClick();
             onToggleSide();
           }}
-          className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-50 hover:border-slate-300 text-xs font-semibold text-slate-700 shadow-2xs transition-all cursor-pointer"
-          aria-label={side === 'front' ? 'Flip to show card back' : 'Flip to show card front'}
+          className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-50 hover:border-slate-300 text-xs font-semibold text-slate-700 shadow-2xs transition-all cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0077B6]"
         >
-          <RotateCw className="w-3.5 h-3.5 text-[#0077B6]" />
+          <RotateCw className="w-3.5 h-3.5 text-[#035388]" aria-hidden="true" />
           <span>{side === 'front' ? 'Show Back Side' : 'Show Front Side'}</span>
         </button>
       </div>
 
       {/* Light Mode Preview Pedestal */}
       <div
-        className="w-full rounded-2xl border border-slate-200 bg-[#F1F5F9] p-6 sm:p-10 flex items-center justify-center min-h-[560px] overflow-hidden shadow-inner relative"
+        className="w-full rounded-2xl border border-slate-200 bg-[#F1F5F9] p-4 sm:p-10 flex items-center justify-center min-h-[420px] sm:min-h-[560px] overflow-hidden shadow-inner relative"
         style={{
           backgroundImage:
             'radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.9) 0%, transparent 80%), linear-gradient(rgba(148, 163, 184, 0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(148, 163, 184, 0.1) 1px, transparent 1px)',
           backgroundSize: '100% 100%, 20px 20px, 20px 20px',
         }}
       >
-        {/* The Exact Badge */}
-        <div className="relative z-10 transition-transform duration-200">
+        {/* Responsive scaling wrapper prevents mobile horizontal clipping while export uses unscaled 3x capture */}
+        <div
+          className={`relative z-10 transition-transform duration-200 origin-center ${
+            profile.orientation === 'horizontal'
+              ? 'scale-[0.62] sm:scale-[0.88] lg:scale-100'
+              : 'scale-[0.92] sm:scale-100'
+          }`}
+        >
           <BadgeShell
             side={side}
             orientation={profile.orientation}
@@ -171,6 +176,8 @@ export const BadgePreview: React.FC<BadgePreviewProps> = ({
       {/* Feedback Banner */}
       {feedback && (
         <div
+          role="status"
+          aria-live="polite"
           className={`flex items-center gap-2 p-3 rounded-xl border text-xs font-medium transition-all ${
             feedback.type === 'success'
               ? 'bg-emerald-50 border-emerald-200 text-emerald-800'
@@ -178,9 +185,9 @@ export const BadgePreview: React.FC<BadgePreviewProps> = ({
           }`}
         >
           {feedback.type === 'success' ? (
-            <CheckCircle2 className="w-4 h-4 shrink-0 text-emerald-600" />
+            <CheckCircle2 className="w-4 h-4 shrink-0 text-emerald-700" aria-hidden="true" />
           ) : (
-            <AlertCircle className="w-4 h-4 shrink-0 text-rose-600" />
+            <AlertCircle className="w-4 h-4 shrink-0 text-rose-700" aria-hidden="true" />
           )}
           <span className="flex-1">{feedback.message}</span>
         </div>
@@ -192,16 +199,16 @@ export const BadgePreview: React.FC<BadgePreviewProps> = ({
           type="button"
           onClick={handleDownload}
           disabled={isExporting}
-          className="w-full sm:flex-1 flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-[#0077B6] hover:bg-[#026aa2] active:bg-[#025b8b] text-white font-bold text-xs uppercase tracking-wider shadow-sm transition-all cursor-pointer disabled:opacity-60"
+          className="w-full sm:flex-1 flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-[#0077B6] hover:bg-[#026aa2] active:bg-[#025b8b] text-white font-bold text-xs uppercase tracking-wider shadow-sm transition-all cursor-pointer disabled:opacity-60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0077B6]"
         >
           {isExporting ? (
             <>
-              <Loader2 className="w-4 h-4 animate-spin" />
+              <Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" />
               <span>Generating Badge…</span>
             </>
           ) : (
             <>
-              <Download className="w-4 h-4" />
+              <Download className="w-4 h-4" aria-hidden="true" />
               <span>Download ID Card (PNG)</span>
             </>
           )}
@@ -210,14 +217,14 @@ export const BadgePreview: React.FC<BadgePreviewProps> = ({
         <button
           type="button"
           onClick={handleShare}
-          className="w-full sm:w-auto flex items-center justify-center gap-2 px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-xs font-semibold text-slate-700 shadow-2xs transition-all cursor-pointer"
+          className="w-full sm:w-auto flex items-center justify-center gap-2 px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-xs font-semibold text-slate-700 shadow-2xs transition-all cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0077B6]"
         >
-          <Share2 className="w-4 h-4 text-[#0077B6]" />
+          <Share2 className="w-4 h-4 text-[#035388]" aria-hidden="true" />
           <span>Share</span>
         </button>
       </div>
 
-      <p className="text-[11px] text-slate-400 text-center">
+      <p className="text-xs text-slate-600 text-center">
         Exports active {side} face in 3× resolution ({currentWidth * 3} × {currentHeight * 3} px).
       </p>
     </div>

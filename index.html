@@ -6,42 +6,33 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 
     <!-- Primary Title & SEO -->
-    <title>Stark Industries Security ID Generator — Identity & Access Systems</title>
-    <meta name="title" content="Stark Industries Security ID Generator — Identity & Access Systems" />
-    <meta name="description" content="Generate authentic Stark Industries security ID badges, research credentials, and facility access keycards inspired by the Marvel Cinematic Universe. Customize employee details, upload photos locally with zero server storage, preview both sides, and export print-ready 3× high-resolution PNGs." />
-    <meta name="keywords" content="Stark Industries ID generator, Iron Man badge, Tony Stark ID card, Marvel prop replica, Avengers security badge, employee badge maker, MCU prop generator, Pepper Potts ID, Peter Parker intern pass, Marvel prop creator, Stark Industries badge maker" />
-    <meta name="author" content="Stark Industries Access Systems" />
-    <link rel="canonical" href="https://stark-id.vercel.app/" />
+    <title>Stark Industries ID Card Generator &amp; Template (Free PNG)</title>
+    <meta name="title" content="Stark Industries ID Card Generator &amp; Template (Free PNG)" />
+    <meta name="description" content="Create a free Stark Industries ID card online. Customize Tony Stark, Pepper Potts, or Peter Parker badge templates with your photo and download 3× print-ready PNGs." />
+    <meta name="author" content="Abhinav Dubey" />
+    <link rel="canonical" href="https://stark-industries.abhinavdubey.in/" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
 
-    <!-- OpenGraph (Facebook, LinkedIn, Discord, Slack, iMessage) -->
+    <!-- OpenGraph (Facebook, LinkedIn, Discord, Slack, WhatsApp, iMessage) -->
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Stark Industries Security ID Generator" />
-    <meta property="og:title" content="Stark Industries Security ID Generator — Fan-Made Prop Credential Studio" />
-    <meta property="og:description" content="Create authentic Stark Industries security ID badges, research credentials, and facility access keycards with custom photos, barcodes, and high-resolution 3× export." />
-    <meta property="og:url" content="https://stark-id.vercel.app/" />
-    <meta property="og:image" content="https://stark-id.vercel.app/og-image.png" />
-    <meta property="og:image:secure_url" content="https://stark-id.vercel.app/og-image.png" />
+    <meta property="og:site_name" content="Stark Industries ID Card Generator" />
+    <meta property="og:title" content="Stark Industries ID Card Generator &amp; Template (Free PNG)" />
+    <meta property="og:description" content="Create custom Stark Industries prop security ID badges and printable templates with Tony Stark, Pepper Potts, and Peter Parker presets. 100% browser-local and free." />
+    <meta property="og:url" content="https://stark-industries.abhinavdubey.in/" />
+    <meta property="og:image" content="https://stark-industries.abhinavdubey.in/og-image.png" />
+    <meta property="og:image:secure_url" content="https://stark-industries.abhinavdubey.in/og-image.png" />
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Stark Industries Security ID Generator Card Preview" />
+    <meta property="og:image:alt" content="Stark Industries Security ID Card Generator preview showing vertical and horizontal employee badge templates" />
     <meta property="og:locale" content="en_US" />
 
     <!-- Twitter Cards (X / Twitter) -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Stark Industries Security ID Generator" />
-    <meta name="twitter:description" content="Create authentic Marvel Cinematic Universe Stark Industries prop badges and security keycards with live preview and 3× PNG download." />
-    <meta name="twitter:image" content="https://stark-id.vercel.app/og-image.png" />
-    <meta name="twitter:image:alt" content="Stark Industries Security ID Generator Card Preview" />
-
-    <!-- GEO (Geographic / Location Metadata) -->
-    <meta name="geo.region" content="US-CA" />
-    <meta name="geo.placename" content="Malibu, California" />
-    <meta name="geo.position" content="34.0033;-118.8066" />
-    <meta name="ICBM" content="34.0033, -118.8066" />
-    <meta name="coverage" content="Worldwide" />
-    <meta name="distribution" content="Global" />
+    <meta name="twitter:title" content="Stark Industries ID Card Generator &amp; Template (Free PNG)" />
+    <meta name="twitter:description" content="Design and download 3× print-ready Stark Industries prop ID badges with custom photos, barcodes, and dual-sided preview. Free and 100% private." />
+    <meta name="twitter:image" content="https://stark-industries.abhinavdubey.in/og-image.png" />
+    <meta name="twitter:image:alt" content="Stark Industries Security ID Card Generator preview" />
 
     <!-- Favicons & Touch Icons -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -58,79 +49,123 @@
     <meta name="apple-mobile-web-app-title" content="Stark ID" />
     <meta name="application-name" content="Stark ID" />
 
-    <!-- Preconnect for fast fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+    <!-- Preload LCP Assets -->
+    <link rel="preload" as="image" href="/presets/stark_logo_stacked_navy.png" fetchpriority="high" />
+    <link rel="preload" as="image" href="/presets/tony-stark-badge-portrait.jpg" fetchpriority="high" />
 
-    <!-- AEO (Answer Engine Optimization) & JSON-LD Structured Data: WebApplication -->
+    <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebApplication",
-      "name": "Stark Industries Security ID Generator",
-      "alternateName": ["Stark ID Generator", "Stark Industries Badge Maker"],
-      "url": "https://stark-id.vercel.app/",
-      "description": "Interactive fan-made web tool to generate authentic Marvel Cinematic Universe Stark Industries prop badges, research credentials, and facility access keycards with local image processing and 3x print-ready exports.",
-      "applicationCategory": "DesignApplication",
-      "operatingSystem": "All modern browsers (Web, macOS, iOS, Windows, Android, Linux)",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      },
-      "author": {
-        "@type": "Organization",
-        "name": "Stark Industries Access Systems (Fan Recreation)"
-      },
-      "featureList": [
-        "Vertical Research Credential & Horizontal Facility Access Pass variations",
-        "Live dual-sided front and back card preview with 3D flip controls",
-        "Curated employee profiles for Tony Stark, Virginia Potts, and Peter Parker",
-        "Browser-local photo upload with interactive zoom and pan positioning",
-        "Zero server uploads: 100% private client-side processing",
-        "Crisp scannable Code-128 barcode and QR code generation",
-        "High-resolution 3x pixel ratio print-ready PNG download"
-      ]
-    }
-    </script>
-
-    <!-- AEO & Search Intent: FAQPage Schema for AI Answer Engines (Perplexity, ChatGPT, Gemini, Copilot) -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
+      "@graph": [
         {
-          "@type": "Question",
-          "name": "How do I make a Stark Industries Security ID badge?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Open the Stark Industries Security ID Generator, choose between the Vertical Staff Credential (320x490) or Horizontal Facility Pass (500x315), select an employee preset (such as Tony Stark or Virginia Potts) or enter custom details, upload a photo, adjust the zoom and framing sliders, and click Download PNG to export a high-resolution 3× print-ready badge."
+          "@type": "WebSite",
+          "@id": "https://stark-industries.abhinavdubey.in/#website",
+          "url": "https://stark-industries.abhinavdubey.in/",
+          "name": "Stark Industries ID Card Generator",
+          "description": "Free unofficial fan-made Stark Industries security ID badge generator, templates, and printing guides.",
+          "inLanguage": "en-US",
+          "publisher": {
+            "@id": "https://stark-industries.abhinavdubey.in/#creator"
           }
         },
         {
-          "@type": "Question",
-          "name": "Are uploaded employee photos uploaded or stored on any server?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. All portrait processing and badge composition occurs entirely inside your local web browser via HTML5 Canvas and the FileReader API. Your images are never transmitted to or stored on any remote server."
-          }
+          "@type": "Person",
+          "@id": "https://stark-industries.abhinavdubey.in/#creator",
+          "name": "Abhinav Dubey",
+          "url": "https://abhinavdubey.in/"
         },
         {
-          "@type": "Question",
-          "name": "What image resolution are the generated Stark Industries ID badges exported at?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Badges are exported at 3× resolution for professional prop making and printing: 960 × 1470 px for Vertical badges and 1500 × 945 px for Horizontal cards, rendered with lossless PNG compression."
-          }
+          "@type": "WebPage",
+          "@id": "https://stark-industries.abhinavdubey.in/#webpage",
+          "url": "https://stark-industries.abhinavdubey.in/",
+          "name": "Stark Industries ID Card Generator & Template (Free PNG)",
+          "isPartOf": {
+            "@id": "https://stark-industries.abhinavdubey.in/#website"
+          },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://stark-industries.abhinavdubey.in/og-image.png",
+            "width": 1200,
+            "height": 630
+          },
+          "inLanguage": "en-US",
+          "description": "Create a free Stark Industries ID card online. Customize Tony Stark, Pepper Potts, or Peter Parker badge templates with your photo and download 3× print-ready PNGs."
+        },
+        {
+          "@type": "WebApplication",
+          "@id": "https://stark-industries.abhinavdubey.in/#app",
+          "name": "Stark Industries Security ID Card Generator",
+          "alternateName": ["Stark ID Generator", "Stark Industries Badge Maker", "Stark Industries ID Card Template"],
+          "url": "https://stark-industries.abhinavdubey.in/",
+          "image": "https://stark-industries.abhinavdubey.in/og-image.png",
+          "description": "Free unofficial fan-made web tool to customize and download printable Stark Industries security ID badges in vertical and horizontal layouts with 100% browser-local photo processing.",
+          "applicationCategory": "DesignApplication",
+          "operatingSystem": "All modern browsers (Web, macOS, iOS, Windows, Android, Linux)",
+          "browserRequirements": "Requires JavaScript and HTML5 Canvas support",
+          "isAccessibleForFree": true,
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          "author": {
+            "@id": "https://stark-industries.abhinavdubey.in/#creator"
+          },
+          "featureList": [
+            "Vertical Staff Credential (320 × 490 px preview; 960 × 1470 px 3× PNG export)",
+            "Horizontal Facility Access Pass (500 × 335 px preview; 1500 × 1005 px 3× PNG export)",
+            "Live dual-sided front and back card preview with flip toggle and optional lanyard sleeve",
+            "Built-in employee presets for Tony Stark, Virginia Potts, and Peter Parker",
+            "Browser-local photo upload with interactive zoom and X/Y framing controls",
+            "Zero server uploads: 100% private client-side processing via FileReader and HTML5 Canvas",
+            "Scannable Code-128 barcode generation from custom serial codes"
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://stark-industries.abhinavdubey.in/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How do I make a custom Stark Industries Security ID badge?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Choose Vertical (320 × 490 px) or Horizontal (500 × 335 px), pick a preset such as Tony Stark, Virginia Potts, or Peter Parker (or enter your own name, job title, security level, and serial code), upload a portrait photo, adjust the zoom and offset sliders, and click Download ID Card (PNG) to save a 3× print-ready image."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are uploaded portrait photos sent to or stored on a server?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. All photo reading, framing, and PNG rendering happen locally inside your web browser using the FileReader API and HTML5 Canvas. Uploaded images are never transmitted to or stored on any server."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What resolution are exported Stark Industries ID cards?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Badges export as lossless PNGs at 3× pixel ratio: 960 × 1470 px for Vertical badges and 1500 × 1005 px for Horizontal badges, which prints sharply at standard CR80 ID card dimensions (3.375 × 2.125 inches / 85.6 × 54 mm) at 300 DPI."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is this Stark Industries ID card generator free and official?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It is 100% free to use with no account or watermark. It is an unofficial fan-made prop project created by Abhinav Dubey and is not affiliated with Marvel Studios, Marvel Entertainment, or The Walt Disney Company."
+              }
+            }
+          ]
         }
       ]
     }
     </script>
   </head>
   <body class="bg-[#F8FAFC] text-slate-900 antialiased selection:bg-blue-100 selection:text-[#0077B6] min-h-screen">
-    <div id="root"></div>
+    <div id="root"><!--app-html--></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://stark-id.vercel.app/sitemap.xml
+Sitemap: https://stark-industries.abhinavdubey.in/sitemap.xml

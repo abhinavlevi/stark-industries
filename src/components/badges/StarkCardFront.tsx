@@ -70,7 +70,10 @@ export const StarkCardFront: React.FC<StarkCardFrontProps> = ({ profile }) => {
             {profile.photoUrl ? (
               <img
                 src={profile.photoUrl}
-                alt={name}
+                alt={`${name} Stark Industries ID badge portrait`}
+                width={520}
+                height={640}
+                fetchPriority="high"
                 crossOrigin="anonymous"
                 className="w-full h-full object-cover select-none pointer-events-none"
                 style={{
@@ -91,9 +94,9 @@ export const StarkCardFront: React.FC<StarkCardFrontProps> = ({ profile }) => {
 
           {/* Integrated Solid White Nameplate directly under the photo */}
           <div className="w-full bg-white px-3 py-2.5 text-center shadow-md">
-            <h2 className="font-sans font-black text-[18px] tracking-tight leading-none text-[#0B1528] truncate">
+            <p className="font-sans font-black text-[18px] tracking-tight leading-none text-[#0B1528] truncate">
               {name}
-            </h2>
+            </p>
             <p className="font-sans font-bold text-[11px] tracking-wide text-[#0077B6] mt-1 leading-none truncate">
               {role}
             </p>

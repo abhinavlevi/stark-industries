@@ -1,4 +1,3 @@
-import { toPng } from 'html-to-image';
 import { BadgeSide, BadgeOrientation } from '../types/badge';
 import { BADGE_SIZES } from '../components/badges/BadgeShell';
 import { soundFx } from './audio';
@@ -27,6 +26,9 @@ export async function exportBadgeAsPng({
       // Continue anyway
     }
   }
+
+  // Dynamically load html-to-image only when the user exports
+  const { toPng } = await import('html-to-image');
 
   await new Promise((resolve) => setTimeout(resolve, 80));
 

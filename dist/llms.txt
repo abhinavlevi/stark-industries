@@ -1,0 +1,22 @@
+# Stark Industries Security ID Card Generator
+
+> Free, browser-local, fan-made web tool for creating custom Stark Industries prop ID badges and printable templates inspired by Iron Man (2008) and the Marvel Cinematic Universe. Built by Abhinav Dubey. Unofficial fan project — not affiliated with Marvel Studios, Marvel Entertainment, or The Walt Disney Company.
+
+## Canonical Site
+- Homepage (ID Card Generator): https://stark-industries.abhinavdubey.in/
+- Guides & Blog Hub: https://stark-industries.abhinavdubey.in/blog
+
+## Key Features
+- Vertical Staff Credential (320 × 490 px preview; exports at 3× resolution: 960 × 1470 px PNG)
+- Horizontal Facility Access Pass (500 × 335 px preview; exports at 3× resolution: 1500 × 1005 px PNG)
+- Dual-sided front and back preview with Code-128 barcode, holographic seal graphic, and smart-chip visual
+- Built-in character presets: Tony Stark (CEO/Owner), Virginia "Pepper" Potts (CEO), and Peter Parker (Research Intern)
+- 100% client-side photo upload and framing (FileReader + HTML5 Canvas); uploaded images never leave the user's browser
+- Free to use with no account or watermark
+
+## Guides & Documentation
+- [Stark Industries Explained](https://stark-industries.abhinavdubey.in/blog/stark-industries-explained): Fictional history, founders, CEOs, and technology divisions of Stark Industries in comics and the MCU, clearly distinguished from real-world companies.
+- [Iron Man & Stark Industries ID Card Template Guide](https://stark-industries.abhinavdubey.in/blog/iron-man-id-card-template): Comparison of vertical and horizontal badge layouts, character presets, and customization tips.
+- [Tony Stark and Stark Industries](https://stark-industries.abhinavdubey.in/blog/tony-stark-and-stark-industries): Character roles, leadership timeline, and fictional clearance structure for Tony Stark, Pepper Potts, and Peter Parker.
+- [How to Print a Custom ID Card](https://stark-industries.abhinavdubey.in/blog/how-to-print-an-id-card): Practical guide to printing 300 DPI PNG badges on cardstock, PVC, or laminated sleeves.
+- [Standard ID Card Size and Dimensions](https://stark-industries.abhinavdubey.in/blog/standard-id-card-size-and-dimensions): ISO/IEC 7810 ID-1 (CR80) specifications, millimeter/inch measurements, and 300 DPI pixel math.
